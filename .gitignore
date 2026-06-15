@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output / Saves folder
+saves/
+
+# IDE settings
+.vscode/
+.idea/
